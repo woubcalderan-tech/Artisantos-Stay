@@ -1,0 +1,28 @@
+/Artisantos-Stay-Review/
+/original/
+/references/*
+!/references/official-logo.jpeg
+
+# Superseded footer derivatives retained in the local workspace.
+/website/img/footer/pools-above-[0-9]*.webp
+
+# Local tools, caches and logs.
+.vercel/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+
+# Credentials and local environment.
+.env
+.env.*
+!.env.example
+.npmrc
+.netrc
+.htpasswd
+*.pem
+*.key
+*.p12
+*.pfx

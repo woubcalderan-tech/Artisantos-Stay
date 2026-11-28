@@ -1,0 +1,572 @@
+{
+  "milestone": "B7.1",
+  "sourceRoot": "website/",
+  "fileCount": 112,
+  "totalBytes": 18537488,
+  "externalHosts": [
+    "fonts.googleapis.com",
+    "fonts.gstatic.com"
+  ],
+  "files": [
+    {
+      "path": "assets/css/homepage.css",
+      "bytes": 22571,
+      "sha256": "2a34481c55ca5be951fab7ac4a1a80708cde9d6048e5485b328e39d2fa1c2694"
+    },
+    {
+      "path": "assets/css/navigation.css",
+      "bytes": 7834,
+      "sha256": "d84d858fd7f8579d7ec399a102964f43c94e750aafdab2b53e8ab8862c31a14f"
+    },
+    {
+      "path": "assets/css/shared.css",
+      "bytes": 17793,
+      "sha256": "4621a4b177ca62bc8cea4fb46262733dd7b90dcf87793068838f9059896c405b"
+    },
+    {
+      "path": "assets/js/navigation.js",
+      "bytes": 4545,
+      "sha256": "a61a2141bc82a6b96eb725f2a7c378662be498493d2c9693f7ca24c1ef07a780"
+    },
+    {
+      "path": "assets/js/translations.js",
+      "bytes": 12906,
+      "sha256": "bb92bdf59570fea838e49dd0e3c89fb0f40eb4dfdc200a60817f4c8669bd2559"
+    },
+    {
+      "path": "attractions/index.html",
+      "bytes": 7748,
+      "sha256": "709fbd73887be5588fc19b3cf1909907657b2289d6e65c9978dbcc7e99865489"
+    },
+    {
+      "path": "book/index.html",
+      "bytes": 11324,
+      "sha256": "a8a4ce64dc7efc1e9be2381f7f84804ee8e13b0737bc573254e45ba3a6745a40"
+    },
+    {
+      "path": "contact/index.html",
+      "bytes": 9324,
+      "sha256": "5fb8aa5671344fb855f2cd7e1f121f40b568272bde37650de9ced7d533cee216"
+    },
+    {
+      "path": "dining/index.html",
+      "bytes": 7690,
+      "sha256": "f730bbd939293305c95b78be9d9c24e0ac8d24a5647aaa110fdb59305074b40c"
+    },
+    {
+      "path": "img/booking/terrace-sunset-1280.webp",
+      "bytes": 274636,
+      "sha256": "cb8fd00571f4acd0326714c3217eedf7b8f1b3a4c8c014874e89228f4b8e1b5f"
+    },
+    {
+      "path": "img/booking/terrace-sunset-1448.webp",
+      "bytes": 400112,
+      "sha256": "20974b0a8857b3b44b995e768b651abdd1ab87180317dda4574bdf841cabab93"
+    },
+    {
+      "path": "img/booking/terrace-sunset-480.webp",
+      "bytes": 47412,
+      "sha256": "ddd06dde2e953818306b352ea1304395906e212d521ac3567c85fa1dda7098d1"
+    },
+    {
+      "path": "img/booking/terrace-sunset-640.webp",
+      "bytes": 74680,
+      "sha256": "c90ccadbb35e168b614e9744cea8e6608aad3b0ee425982b0d98a87cd51c9bf4"
+    },
+    {
+      "path": "img/booking/terrace-sunset-960.webp",
+      "bytes": 176246,
+      "sha256": "45aadf273ef10585e201c3f975b6cb88757b7dbcbefc34d79d9bd0a4156a3e43"
+    },
+    {
+      "path": "img/destinations/bufadora-480.webp",
+      "bytes": 50578,
+      "sha256": "c8984f28a9e7aa4d9257864e92df6c59f97b6b3e1cf4ac2d37fcbe17ed2c608e"
+    },
+    {
+      "path": "img/destinations/bufadora-640.webp",
+      "bytes": 87092,
+      "sha256": "a1f6615d75fdf839e522428ab6c1cb690f922f839543bd52e680e17dab80554d"
+    },
+    {
+      "path": "img/destinations/bufadora-960.webp",
+      "bytes": 210260,
+      "sha256": "6459f61b921792d1f12808f167f8050c3d7736e15d38f944f1f5643b270c3ba8"
+    },
+    {
+      "path": "img/destinations/downtown-480.webp",
+      "bytes": 39906,
+      "sha256": "78f41ff550dc8c3061904b1e9fa3193af891ab81b733bfe78aaddaaf21d882b5"
+    },
+    {
+      "path": "img/destinations/downtown-640.webp",
+      "bytes": 63150,
+      "sha256": "4f12a22874e2dcee5f1fe49c027dbd7565a7be9746d43f559a8c28bf4e17fb78"
+    },
+    {
+      "path": "img/destinations/downtown-960.webp",
+      "bytes": 103938,
+      "sha256": "f25c73bbfe48abc1619a10ff016829d9e6f70b3779d62c347672a28a4d46fb24"
+    },
+    {
+      "path": "img/destinations/los-portales-480.webp",
+      "bytes": 63892,
+      "sha256": "750c2ed169a3cd58c688b78380827d096b22ac1847ea65b0d320ff8e6b0bdf9b"
+    },
+    {
+      "path": "img/destinations/los-portales-640.webp",
+      "bytes": 115326,
+      "sha256": "defbcea468812addb7dffce5022e51bfbfc09ffc23e457575b5f252f74f25d3d"
+    },
+    {
+      "path": "img/destinations/los-portales-960.webp",
+      "bytes": 242096,
+      "sha256": "900c744da8b4fb37cf4c5b5976409ea1f63ae899eda9d5ed68c562bcdb6be2c1"
+    },
+    {
+      "path": "img/destinations/popotla-1280.webp",
+      "bytes": 311870,
+      "sha256": "bc4b316cc576da398d24fbcc82b085ddef122e49cea9a539538acd8dea65c3b5"
+    },
+    {
+      "path": "img/destinations/popotla-1536.webp",
+      "bytes": 467700,
+      "sha256": "aedd1e287774f645564f877e3a23f2b3bf5324b275ef7a879c6c26fe1e89c5d5"
+    },
+    {
+      "path": "img/destinations/popotla-480.webp",
+      "bytes": 53840,
+      "sha256": "a345c4d102c5e969a7343228c19faaef287f16a3964e0fd2411dce4ccfb46fb0"
+    },
+    {
+      "path": "img/destinations/popotla-640.webp",
+      "bytes": 90592,
+      "sha256": "c01367d6671783a28f765232892a71e623524098f28f303053e88708a5c22498"
+    },
+    {
+      "path": "img/destinations/popotla-960.webp",
+      "bytes": 194592,
+      "sha256": "ba40e64fa3130778475b3c5ae096d7f0e594c8ffd8a0759b147e0e25e19d5f16"
+    },
+    {
+      "path": "img/destinations/puerto-nuevo-1280.webp",
+      "bytes": 284564,
+      "sha256": "d013cb3affad20552152e5c7f37c2357915debbcd305d88e345298bf298b51ec"
+    },
+    {
+      "path": "img/destinations/puerto-nuevo-1536.webp",
+      "bytes": 427300,
+      "sha256": "2a00ef84a40fa2a4a6e4a46f5e2e25be2ea07db979134eaef51c91e8ea1d9876"
+    },
+    {
+      "path": "img/destinations/puerto-nuevo-480.webp",
+      "bytes": 55586,
+      "sha256": "0a3aba38a70e9167127b31d666f41c0d9d73781247613aee23c0ae1c29fb5bdf"
+    },
+    {
+      "path": "img/destinations/puerto-nuevo-640.webp",
+      "bytes": 88162,
+      "sha256": "1a07bdf01b3e9d75bf9f12b57e512006a3f640d8fce95cfdcb1e88330cf2e1be"
+    },
+    {
+      "path": "img/destinations/puerto-nuevo-960.webp",
+      "bytes": 181878,
+      "sha256": "a3219cde54ebb937824dffadc93cb553aba13404a52864798e36e5164ca6054e"
+    },
+    {
+      "path": "img/destinations/valle-480.webp",
+      "bytes": 49910,
+      "sha256": "8d2043da25a5bed37d728d4baf2f448b4b3bd2591d94616be85b7eb9f9db97be"
+    },
+    {
+      "path": "img/destinations/valle-640.webp",
+      "bytes": 76554,
+      "sha256": "e4dc9d3cf9614ef039fd1282c7ddc12f7a03210e0133f2a258935427017f907c"
+    },
+    {
+      "path": "img/destinations/valle-960.webp",
+      "bytes": 141792,
+      "sha256": "d24664b81c12fc24245dedbd748997a75e4a2c9a84ed16e3dd6f71fb45bcfc67"
+    },
+    {
+      "path": "img/favicon.png",
+      "bytes": 1514,
+      "sha256": "fb2d261236f34e04df1a0471160925ab551daf03bd5e22253d0dca4659752a38"
+    },
+    {
+      "path": "img/footer/logo-dark-trim.png",
+      "bytes": 191751,
+      "sha256": "6cfe45bee16f17ef0c4a1719ed573c31a1f428a51cd8ea608e12ab709b923715"
+    },
+    {
+      "path": "img/footer/pools-above-wide-1280.webp",
+      "bytes": 194890,
+      "sha256": "b807f24ff91f20dc333159466f92891f0daf16f57186853c51bdb75e413921f8"
+    },
+    {
+      "path": "img/footer/pools-above-wide-1600.webp",
+      "bytes": 295478,
+      "sha256": "efe1657b56e3a0e0671b05f4378f9f358a208c0fd7deed6ac807cb1d0c548562"
+    },
+    {
+      "path": "img/footer/pools-above-wide-2172.webp",
+      "bytes": 513840,
+      "sha256": "8be31be1406893f147fcd25b840d17959e806fe59261574cd58f3409487e442f"
+    },
+    {
+      "path": "img/footer/pools-above-wide-480.webp",
+      "bytes": 28504,
+      "sha256": "fddbbc27f588e628059f4a0c616e838342b248230bd70e08c693ccb25d26b2ef"
+    },
+    {
+      "path": "img/footer/pools-above-wide-640.webp",
+      "bytes": 51336,
+      "sha256": "bb6ac8a5cd1a7135beb14909ffc5f05c36169b61dbffc3632b60ed95e7a41d48"
+    },
+    {
+      "path": "img/footer/pools-above-wide-960.webp",
+      "bytes": 105732,
+      "sha256": "05a80a5b84268f394e15f22cc4a3b8cf4b8f1b13d08ff08ea5548700b0bff0d6"
+    },
+    {
+      "path": "img/hero/terrace-1120.avif",
+      "bytes": 154817,
+      "sha256": "787b6b5b6f0255f6da7a7aedb0e7c569b4f1f3f37fe646ad01a28afb4062f353"
+    },
+    {
+      "path": "img/hero/terrace-1120.webp",
+      "bytes": 226658,
+      "sha256": "f591c0118d6be2ae5c280b8029b4796eb94e772b2049d2afb71fee25271129d9"
+    },
+    {
+      "path": "img/hero/terrace-1280.avif",
+      "bytes": 187575,
+      "sha256": "edfd04212297b7acc5d9f07fba12b036bd42e0e5a337b6e3cbf8d664c9d9a505"
+    },
+    {
+      "path": "img/hero/terrace-1280.webp",
+      "bytes": 279572,
+      "sha256": "d1c92aeb4ffaac87c695080b537e22ef306624820cbd29079eab0010f3fe236f"
+    },
+    {
+      "path": "img/hero/terrace-1448.avif",
+      "bytes": 228888,
+      "sha256": "96d79351dd87f1c0d9beeb1273667f07b3c484f8274969b200c394b8cb798275"
+    },
+    {
+      "path": "img/hero/terrace-1448.webp",
+      "bytes": 344082,
+      "sha256": "153e2c923ca7b86cd801ab0fed37c279c2da2377ffa65216a3cfd45ec06befad"
+    },
+    {
+      "path": "img/hero/terrace-640.avif",
+      "bytes": 58065,
+      "sha256": "9095863737fa644dc85ae9b78cce380fd451fb8f58ba68576529810566672307"
+    },
+    {
+      "path": "img/hero/terrace-640.webp",
+      "bytes": 84052,
+      "sha256": "c98867d1c5d0442c765c5cc3bbb26d307515ecb68c2e5e23cf9f14116700078b"
+    },
+    {
+      "path": "img/hero/terrace-800.avif",
+      "bytes": 87502,
+      "sha256": "9b1c7357e5b55b100550b6d866985b388b97204818147cdc09373cf887c9cf45"
+    },
+    {
+      "path": "img/hero/terrace-800.webp",
+      "bytes": 127546,
+      "sha256": "3621dff3e4f603b2e8b694cf0ccbabc2a9939b00ebde142447484f8d0eb0f199"
+    },
+    {
+      "path": "img/hero/terrace-960.avif",
+      "bytes": 119863,
+      "sha256": "72561f8cdb7710f222ce631636f9c85e9132d632cdfbd7bcb93ad843d7af8401"
+    },
+    {
+      "path": "img/hero/terrace-960.webp",
+      "bytes": 178294,
+      "sha256": "4c373ed3c21ec218fe1e540fa6dcb53020cd299577015f007fd598893edcccc9"
+    },
+    {
+      "path": "img/logo-full.png",
+      "bytes": 43882,
+      "sha256": "c18f9306cbefe592ecd4fe90e8a507dc431edf412aff77c71ce473c5268e541c"
+    },
+    {
+      "path": "img/palapa.jpg",
+      "bytes": 104401,
+      "sha256": "b5cc1a637c9d7105f82641fddd358fbf6378ed561f39bdcf92f225deb8075a81"
+    },
+    {
+      "path": "img/residence/dining-1600.webp",
+      "bytes": 483732,
+      "sha256": "7ded78d9e9770da1ebd0870c17aa16cab2f6e25b53e5f805141435b12d831bea"
+    },
+    {
+      "path": "img/residence/dining-640.webp",
+      "bytes": 88686,
+      "sha256": "c80c2f228057325e50a9c85ecab67fdc02c45f81f59d5a8b1c39ca81daead0bc"
+    },
+    {
+      "path": "img/residence/dining-960.webp",
+      "bytes": 212718,
+      "sha256": "a3ddd57611881e337e40037ce1a4774102ffb0f53fc26b87d7470b20ed082f9c"
+    },
+    {
+      "path": "img/residence/hammock-1600.webp",
+      "bytes": 220684,
+      "sha256": "fc435dfd12672670b318f6051f7c8cd5f34bcffb9525962a94e66b5e0167e96c"
+    },
+    {
+      "path": "img/residence/hammock-640.webp",
+      "bytes": 43328,
+      "sha256": "1994e4fd5e6d1c3853405f13aea222db1f74608b4e63c11142bbacbfe4e32ed2"
+    },
+    {
+      "path": "img/residence/hammock-960.webp",
+      "bytes": 103532,
+      "sha256": "b06ee49e30cb8c8e7c2ce66e8b3e2055fc4be3352496b12a1821075ffaf0b009"
+    },
+    {
+      "path": "img/residence/kitchen-1600.webp",
+      "bytes": 126154,
+      "sha256": "d7f11d60aa0a77d4a7285bbe52cb80da53e3c4480de7d17f550efb8861b567b6"
+    },
+    {
+      "path": "img/residence/kitchen-640.webp",
+      "bytes": 32984,
+      "sha256": "3750fb0313885b2a5e15ce135f60136fe33e9aa6249cf35911a9cd47926d20d7"
+    },
+    {
+      "path": "img/residence/kitchen-960.webp",
+      "bytes": 66314,
+      "sha256": "adb5e227ebc6a4b22ceff88edf1a22edeb6aaba696e19df29006deacf95e32c9"
+    },
+    {
+      "path": "img/residence/kitchen-bar-1600.webp",
+      "bytes": 267582,
+      "sha256": "9bb53c3fcb48a857637e12429b6c2c2a079a46969b7051bba2dd5dc7d1b8b9f1"
+    },
+    {
+      "path": "img/residence/kitchen-bar-640.webp",
+      "bytes": 70848,
+      "sha256": "f14f28c239c3556c74b5ca4ce7b73476f01330f5dc03cc9677bc36e2b3145827"
+    },
+    {
+      "path": "img/residence/kitchen-bar-960.webp",
+      "bytes": 139298,
+      "sha256": "1047697e1e3d0693a7847ae706e54797716937440ede2480ee8212cbc8ccda2a"
+    },
+    {
+      "path": "img/residence/living-glass-1600.webp",
+      "bytes": 201242,
+      "sha256": "ef986ccd777f9a55b529b208f86fa804c4b66db82528eaae07ed8069e850bd65"
+    },
+    {
+      "path": "img/residence/living-glass-2400.webp",
+      "bytes": 374296,
+      "sha256": "3ae63893ad70df898cb924d3646b27e5faf3044d20fa1657e2c1c17099c59537"
+    },
+    {
+      "path": "img/residence/living-glass-640.webp",
+      "bytes": 40450,
+      "sha256": "f76559202d11b0252fc5017a03f82ca00abb25faa2a4f7b07dc3a60c308d3193"
+    },
+    {
+      "path": "img/residence/living-glass-960.webp",
+      "bytes": 91002,
+      "sha256": "eb39768e6a6b3307c29f47a2c0407d1fa6d8fdcedb678f4f91fa12abd8df45ba"
+    },
+    {
+      "path": "img/residence/primary-bath-1600.webp",
+      "bytes": 272656,
+      "sha256": "b873f21c6485acbbfe16021c68bd7b394c98ab1a536bd3a158eaa72d17a0ce98"
+    },
+    {
+      "path": "img/residence/primary-bath-640.webp",
+      "bytes": 56264,
+      "sha256": "7415f682976ba49c6a7dbe368f0ead0dad2efec638de92c509d66dd22325ddf2"
+    },
+    {
+      "path": "img/residence/primary-bath-960.webp",
+      "bytes": 129618,
+      "sha256": "5fe3f68c72b403670f42ce1f3e0bc67a2769272f5c16ff5ba6b533544ce63ded"
+    },
+    {
+      "path": "img/residence/primary-bed-1600.webp",
+      "bytes": 209054,
+      "sha256": "79a073875cb9925a17df5c5a22431343a3376ca154048bde08d922583f805377"
+    },
+    {
+      "path": "img/residence/primary-bed-640.webp",
+      "bytes": 40756,
+      "sha256": "92847a0983d5430aa32af98fc41671960815e6c5b8c1208a3725e7c1677ad07e"
+    },
+    {
+      "path": "img/residence/primary-bed-960.webp",
+      "bytes": 97794,
+      "sha256": "acdd0534769a587bb56818ca452f80962c442aebd330c2c2d0277dd9c6441584"
+    },
+    {
+      "path": "img/residence/second-bed-1600.webp",
+      "bytes": 242410,
+      "sha256": "cd71c1ac1b7055a4621675ba23881d668446f3b54d973e2b310244d75b3759d1"
+    },
+    {
+      "path": "img/residence/second-bed-640.webp",
+      "bytes": 43752,
+      "sha256": "61bd12d55360d6c8c7226b07a2b34283a248249cf07dad059e07095c06475e67"
+    },
+    {
+      "path": "img/residence/second-bed-960.webp",
+      "bytes": 109874,
+      "sha256": "e6d98c62728def4a270b9339b3958aadc24202b2e2a787a845d89d750744ceec"
+    },
+    {
+      "path": "img/residence/terrace-lounge-1600.webp",
+      "bytes": 288952,
+      "sha256": "2e45a3de587943472a487dac0c38901ae52351cdc1b3c26d67430f2119a1a983"
+    },
+    {
+      "path": "img/residence/terrace-lounge-640.webp",
+      "bytes": 60702,
+      "sha256": "583ca4883e5a91b5d8672dda61e91006c9526c55a1dd2f7fcc8b1b9e45948906"
+    },
+    {
+      "path": "img/residence/terrace-lounge-960.webp",
+      "bytes": 140884,
+      "sha256": "89055a26b49ae6ce5e38422df5027a046849fd992f5864eb29ace0ddf72be044"
+    },
+    {
+      "path": "img/residence/terrace-pano-1600.webp",
+      "bytes": 165676,
+      "sha256": "763b6b8e49c1f80ccb2b800c5ae5c9628148f1b0254d60559277dadca6d105ce"
+    },
+    {
+      "path": "img/residence/terrace-pano-2400.webp",
+      "bytes": 313314,
+      "sha256": "089d79eec7e2f1a60abaa26a64253581f5d77fe555a0dfb623383beb67b782f5"
+    },
+    {
+      "path": "img/residence/terrace-pano-640.webp",
+      "bytes": 32388,
+      "sha256": "5bc8f9642c016d28a4ce0911b7faccf65e6645e6c42d3e792d08a19f8a7ce2be"
+    },
+    {
+      "path": "img/residence/terrace-pano-960.webp",
+      "bytes": 76242,
+      "sha256": "67b75d2f3abaebf57c1d9b28319fc917d6db1104a783635218df87bafd6ca396"
+    },
+    {
+      "path": "img/residence/terrace-seating-1600.webp",
+      "bytes": 242482,
+      "sha256": "5d5bc06652b9f117324d6ac5e252265378621eebc80c9e2049d8751493687264"
+    },
+    {
+      "path": "img/residence/terrace-seating-640.webp",
+      "bytes": 53036,
+      "sha256": "119625ca83af3f67eeb71d80e98a418c63e519c2f67b2a4e036d225d5d1afbed"
+    },
+    {
+      "path": "img/residence/terrace-seating-960.webp",
+      "bytes": 118776,
+      "sha256": "3aabb2e05e4917cd0febfc83bd808c5067b78f4b9e8205fb2653cf53f8bcca4e"
+    },
+    {
+      "path": "img/resort/basketball-640.webp",
+      "bytes": 59824,
+      "sha256": "c55ce0c5ed38a845018bda23435111baaea0cc283261da46c1beae3677db32fe"
+    },
+    {
+      "path": "img/resort/basketball-960.webp",
+      "bytes": 144846,
+      "sha256": "2fd21d1ba840f8efb0bd22ef248ab8646f3efcba3795da45b8e0be9f6e69c0e2"
+    },
+    {
+      "path": "img/resort/cliff-path-640.webp",
+      "bytes": 157962,
+      "sha256": "202700eb7bae9d3564ffe78b2ed5b43434537a2e3ac972777aa75de6fcbd73d6"
+    },
+    {
+      "path": "img/resort/cliff-path-960.webp",
+      "bytes": 310832,
+      "sha256": "5bce0e3687d52a33903074110779192bdbb05d1d37472c0ffa286042ce2102b9"
+    },
+    {
+      "path": "img/resort/jacuzzi-640.webp",
+      "bytes": 192438,
+      "sha256": "a117384ad54b95137859cb46841c994632fd8bb05954a6c12bb6e2135b87819a"
+    },
+    {
+      "path": "img/resort/jacuzzi-960.webp",
+      "bytes": 378148,
+      "sha256": "635c6a5d29cdbd8b7ee6ecc205a40346a4d7ae3c691d6f3742e4ca1f7e157430"
+    },
+    {
+      "path": "img/resort/pool-deck-640.webp",
+      "bytes": 78024,
+      "sha256": "960fd58ad5c4c31da1d6a56ab0ca835e79d02133f758251f9e6a10ee73e663d2"
+    },
+    {
+      "path": "img/resort/pool-deck-960.webp",
+      "bytes": 177220,
+      "sha256": "23c0fd5c8ee34aeefcaae214b0e95db5eec798fa2b0229e87842d1b72f3faf70"
+    },
+    {
+      "path": "img/resort/pools-above-640.webp",
+      "bytes": 107722,
+      "sha256": "b28484a1d1a8fe0daaf75f0df767e53e27f2092b28e8cb5e6239081e8e5fd4d3"
+    },
+    {
+      "path": "img/resort/pools-above-960.webp",
+      "bytes": 259028,
+      "sha256": "31141c1857473fd2ea9509bef5f5255addff81762a0cb4721a1cd61589cab068"
+    },
+    {
+      "path": "img/resort/tennis-640.webp",
+      "bytes": 116430,
+      "sha256": "8c08826a75cb20284e55e32dba9f7398042f8e2304c823aa8645f3c940916ce2"
+    },
+    {
+      "path": "img/resort/tennis-960.webp",
+      "bytes": 274950,
+      "sha256": "51de412980a9dc07f4b5aa36c208ce809144b7a9d7f35baf5692ed4a501886c6"
+    },
+    {
+      "path": "img/terrace-long.png",
+      "bytes": 2706398,
+      "sha256": "62793a5d3e6e2a6b9537bdc5dbf8d7829c0d29624f583cc4b63d1a6d619b8b4b"
+    },
+    {
+      "path": "img/volleyball.jpg",
+      "bytes": 152637,
+      "sha256": "004c03c1e885224e8b0fdbf70357c83477c79c22c677b4104f73821d8c28d7c7"
+    },
+    {
+      "path": "index.html",
+      "bytes": 21297,
+      "sha256": "9e080abf4f73f5cb0a619d53e6bb2f681634107b58962ea80af7bc2149a2254e"
+    },
+    {
+      "path": "residence/index.html",
+      "bytes": 13285,
+      "sha256": "ce21aec9050679620fb4ae9bf248e7134813fff7f69dabfdfea54593eb8c2964"
+    },
+    {
+      "path": "resort/index.html",
+      "bytes": 10605,
+      "sha256": "43fbe3c51ab0c678aa91d422bb8bd0788d9544ba0a0dd5171350cb3cf16eccb6"
+    },
+    {
+      "path": "reviews/index.html",
+      "bytes": 9401,
+      "sha256": "9fde3a158b823bfca0c61fbb8d8e1c7b7b928be2d1f8969d2005e21b34456311"
+    },
+    {
+      "path": "stay-core.js",
+      "bytes": 25320,
+      "sha256": "20eb826fd8247c1954bb1e1dd7e71b2bb90c1eb7e8633b6d931d1c7caa18ac14"
+    }
+  ]
+}
